@@ -1,0 +1,18 @@
+NO maps/textures/basic/north.xpm
+SO maps/textures/basic/south.xpm
+WE maps/textures/basic/west.xpm
+EA maps/textures/basic/east.xpm
+
+C 53,252,199
+F 134,31,213
+
+1111111111
+1000000001
+1000000001
+1000000001
+1000010001
+1000000001
+1000000001
+10000N0001
+1000000001
+1111111111
